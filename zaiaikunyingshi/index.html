@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱坤影视网_在线影视资源站_高清电影电视剧推荐</title>
+<meta name="description" content="爱坤影视网是专注高清影视资源的中文影视网站，提供电影、电视剧、动漫与纪录片分类索引、热播榜单及节目点评，帮你看片更省心。">
+<meta name="keywords" content="爱坤影视网,在线影视,高清电影,电视剧,影视资源,电影推荐">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="爱坤影视网_在线影视资源站_高清电影电视剧推荐">
+<meta property="og:description" content="爱坤影视网聚合高清电影、热播剧集与纪录片，提供分类导览、榜单推荐与观影点评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.aikun-yingshi.example/#website",
+      "name": "爱坤影视网",
+      "url": "https://www.aikun-yingshi.example/",
+      "description": "爱坤影视网，专注高清影视资源整理与观影推荐的影视站。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.aikun-yingshi.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.aikun-yingshi.example/#organization",
+      "name": "爱坤影视网",
+      "url": "https://www.aikun-yingshi.example/",
+      "foundingDate": "2019-03-18",
+      "description": "爱坤影视网由一支影视编辑团队运营，长期整理院线电影、国产剧集、海外动漫与纪录片的观看指南。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#141a24;
+  --ink-2:#1d2634;
+  --ink-3:#2a3546;
+  --brand:#0f4c5c;
+  --brand-2:#12808f;
+  --brand-3:#2ba3a8;
+  --gold:#e2a33a;
+  --gold-2:#f0c06a;
+  --paper:#f4f6f8;
+  --paper-2:#e8edf1;
+  --text:#1a222e;
+  --muted:#5a6878;
+  --line:#d4dce3;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(15,76,92,.12);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(20,26,36,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.22rem;font-weight:800;color:#fff;letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-3),var(--gold));
+  display:grid;place-items:center;color:#141a24;font-weight:900;font-size:.95rem;
+  flex:0 0 auto;
+}
+.logo span.accent{color:var(--gold-2);}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.25);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.9rem;
+}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  color:#cdd8e2;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(43,163,168,.22);color:#fff;}
+.nav a.active{color:#fff;background:rgba(226,163,58,.22);}
+.header-cta{
+  background:linear-gradient(135deg,var(--gold),var(--gold-2));
+  color:#141a24!important;font-weight:700;padding:.45rem .95rem;border-radius:9px;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d3644 0%,var(--brand) 42%,#123039 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 78% 18%,rgba(226,163,58,.28),transparent 46%),
+    radial-gradient(circle at 12% 88%,rgba(43,163,168,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:4rem 0 4.4rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.32;margin:.5rem 0 1rem;}
+.hero h1 em{font-style:normal;color:var(--gold-2);}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:var(--gold-2);border:1px solid rgba(226,163,58,.5);
+  padding:.2rem .7rem;border-radius:999px;
+}
+.hero p{color:#d2dfe6;font-size:1.02rem;max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#141a24;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(226,163,58,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.85rem .9rem;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--gold-2);}
+.stat span{font-size:.82rem;color:#c3d3db;}
+.hero-media{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 54px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.16);
+  transform:rotate(1.2deg);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;}
+
+/* ---------- sections ---------- */
+section{padding:3.6rem 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-head .tag{
+  font-size:.8rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;
+  text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:.35rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--muted);margin:0;}
+.alt-bg{background:var(--paper-2);}
+
+/* ---------- search & filter ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;}
+.search-box input{
+  flex:1;min-width:0;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--paper);font-size:.95rem;color:var(--text);
+}
+.search-box input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(43,163,168,.18);}
+.btn-search{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.62rem 1.1rem;font-weight:700;font-size:.93rem;
+}
+.btn-search:hover{background:var(--brand-2);}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.34rem .9rem;font-size:.86rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem;}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,76,92,.16);border-color:var(--brand-3);}
+.card-media{position:relative;overflow:hidden;background:var(--ink-2);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(20,26,36,.82);color:var(--gold-2);
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap;}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--muted);
+  border-radius:999px;padding:.28rem .8rem;font-size:.84rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:#e0705c;color:#c4452e;}
+.like-btn.is-liked{background:#fdeceb;border-color:#e0705c;color:#c4452e;font-weight:700;}
+.fav-btn{
+  border:none;background:transparent;color:var(--muted);font-size:.84rem;
+  display:inline-flex;gap:.3rem;align-items:center;padding:.28rem .4rem;border-radius:8px;
+  transition:color .2s,background .2s;
+}
+.fav-btn:hover{background:var(--paper-2);color:var(--brand);}
+.fav-btn.is-fav{color:var(--gold);font-weight:700;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- ranking ---------- */
+.rank-list{display:grid;gap:.75rem;counter-reset:rank;}
+.rank-item{
+  display:flex;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;transition:transform .2s,box-shadow .2s;
+}
+.rank-item:hover{transform:translateX(6px);box-shadow:var(--shadow);}
+.rank-no{
+  flex:0 0 auto;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:var(--ink-3);font-size:.95rem;
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#e2a33a,#f0c06a);color:#141a24;}
+.rank-item:nth-child(2) .rank-no{background:linear-gradient(135deg,#12808f,#2ba3a8);}
+.rank-item:nth-child(3) .rank-no{background:linear-gradient(135deg,#6b7f8b,#94a6b2);}
+.rank-info{flex:1;min-width:0;}
+.rank-info strong{display:block;font-size:.98rem;}
+.rank-info span{font-size:.83rem;color:var(--muted);}
+.rank-heat{font-size:.84rem;color:var(--brand-2);font-weight:700;white-space:nowrap;}
+
+/* ---------- editorial / two column ---------- */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:start;}
+.prose h3{margin-top:1.6rem;font-size:1.1rem;}
+.prose h3:first-child{margin-top:0;}
+.prose p{color:#33414f;font-size:.96rem;}
+.prose ul{padding-left:1.15rem;color:#33414f;font-size:.95rem;}
+.prose li{margin:.4rem 0;}
+.figure-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.figure-card img{aspect-ratio:3/2;object-fit:cover;}
+.figure-card figcaption{padding:.9rem 1rem;font-size:.87rem;color:var(--muted);}
+.quote{
+  border-left:4px solid var(--gold);background:#fff;padding:1rem 1.2rem;
+  border-radius:0 12px 12px 0;color:#33414f;font-size:.95rem;margin:1.4rem 0;
+}
+
+/* ---------- timeline ---------- */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.tl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.tl-card:hover{border-color:var(--brand-3);box-shadow:var(--shadow);transform:translateY(-4px);}
+.tl-card time{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px;}
+.tl-card h3{font-size:1rem;margin:.4rem 0 .5rem;}
+.tl-card p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--text);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .25s;}
+.faq-item.is-open .faq-q::after{content:"－";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.is-open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--muted);}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--ink);color:#b9c6d2;padding:3rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer a{color:#b9c6d2;font-size:.9rem;display:block;padding:.2rem 0;transition:color .2s;}
+.site-footer a:hover{color:var(--gold-2);}
+.site-footer p{font-size:.9rem;margin:.4rem 0;color:#9aabba;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  font-size:.84rem;color:#8b9cab;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(15,76,92,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);
+  background:rgba(20,26,36,.95);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 28px rgba(0,0,0,.3);
+  max-width:88vw;text-align:center;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .hero-media{transform:none;}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:var(--ink-2);padding:.7rem 1.1rem 1.1rem;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    display:none;
+  }
+  .nav.is-open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  section{padding:2.6rem 0;}
+  .grid{grid-template-columns:1fr;}
+  .stats,.hero-stats{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .timeline{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .rank-item{flex-wrap:wrap;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  .btn{padding:.62rem 1.05rem;font-size:.92rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="爱坤影视网首页">
+      <span class="logo-mark" aria-hidden="true">爱</span>
+      <span>爱坤影视<span class="accent">网</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">片库</a>
+      <a href="#ranking">热播榜</a>
+      <a href="#guide">观影指南</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#faq" class="header-cta">观影入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">爱坤影视网 · 高清影视资源站</span>
+        <h1 id="hero-title">在<em>爱坤影视网</em>，找到今晚想看的那一部</h1>
+        <p>从院线新片到高分剧集，从动漫续作到口碑纪录片，爱坤影视网用清晰的分类索引与编辑点评，把散落的影视资源整理成一份可以放心参考的观影清单。你只需要说出想看什么类型，剩下的交给片库。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库 🔍</a>
+          <a class="btn btn-ghost" href="#ranking">查看本周热播榜</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><span>已收录影视条目</span></div>
+          <div class="stat"><b>36 类</b><span>题材与地区标签</span></div>
+          <div class="stat"><b>每日 08:00</b><span>榜单与上新同步</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70"
+             alt="影院座椅与银幕光影，爱坤影视网首页展示的观影场景配图" loading="lazy" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="alt-bg" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影视片库</span>
+        <h2 id="library-title">按类型与地区筛选，快速定位想看的内容</h2>
+        <p>爱坤影视网的片库按照电影、剧集、动漫、纪录片四大板块组织，并附加地区、年份与题材标签。输入关键词或点击标签即可实时过滤，结果会立刻显示在下方卡片中。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索影视条目</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、导演或题材，例如：悬疑 / 纪录片" autocomplete="off">
+          <button class="btn-search" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="filters" id="filterGroup" role="group" aria-label="题材筛选">
+          <button class="chip is-active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="movie" type="button">电影</button>
+          <button class="chip" data-filter="series" type="button">剧集</button>
+          <button class="chip" data-filter="anime" type="button">动漫</button>
+          <button class="chip" data-filter="doc" type="button">纪录片</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共展示 6 条推荐条目，数据每日更新。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="movie" data-keywords="电影 悬疑 剧情 夜行列车">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="胶片与放映机特写，对应爱坤影视网电影《夜行列车》条目配图" loading="lazy" width="800" height="500">
+            <span class="badge">电影 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜行列车》</h3>
+            <p>一列穿越雪原的夜车，十二小时车程里线索层层反转。节奏克制，氛围出色，是今年少见的硬派悬疑片。</p>
+            <div class="meta"><span>2026</span><span>剧情 / 悬疑</span><span>118 分钟</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="286">👍 <span class="like-num">286</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-keywords="剧集 都市 职场 长河灯火">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70"
+                 alt="城市夜景灯火，对应爱坤影视网剧集《长河灯火》条目配图" loading="lazy" width="800" height="500">
+            <span class="badge">剧集 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>《长河灯火》</h3>
+            <p>以一条老街的四十年变迁为主线，讲三代人的选择与和解。台词扎实，群像刻画有温度，适合慢慢追。</p>
+            <div class="meta"><span>2026</span><span>都市 / 情感</span><span>全 32 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="412">👍 <span class="like-num">412</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="anime" data-keywords="动漫 科幻 冒险 星尘纪元">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70"
+                 alt="星云与夜空插画，对应爱坤影视网动漫《星尘纪元》条目配图" loading="lazy" width="800" height="500">
+            <span class="badge">动漫 · 科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>《星尘纪元》</h3>
+            <p>少年驾驶旧式飞船横穿星环，寻找失联的母舰。画面细节丰富，世界观设定完整，是本周动漫区评分最高的一部。</p>
+            <div class="meta"><span>2026</span><span>科幻 / 冒险</span><span>更新至 14 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="531">👍 <span class="like-num">531</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="纪录片 自然 海洋 深海回声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=800&q=70"
+                 alt="深海蓝色水体质感，对应爱坤影视网纪录片《深海回声》条目配图" loading="lazy" width="800" height="500">
+            <span class="badge">纪录片 · 自然</span>
+          </div>
+          <div class="card-body">
+            <h3>《深海回声》</h3>
+            <p>摄制组在三年里下潜 264 次，记录中层带的迁徙与发光生物。旁白克制，配乐出色，适合大屏观看。</p>
+            <div class="meta"><span>2026</span><span>自然 / 科普</span><span>6 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="198">👍 <span class="like-num">198</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-keywords="电影 喜剧 家庭 周末厨房">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70"
+                 alt="厨房料理台与食材，对应爱坤影视网喜剧电影《周末厨房》条目配图" loading="lazy" width="800" height="500">
+            <span class="badge">电影 · 喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《周末厨房》</h3>
+            <p>一家三口为了挽救濒临关门的小店，决定参加社区料理赛。笑点自然不油腻，结尾的餐桌戏值得二刷。</p>
+            <div class="meta"><span>2026</span><span>喜剧 / 家庭</span><span>102 分钟</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="347">👍 <span class="like-num">347</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-keywords="剧集 犯罪 刑侦 第七档案室">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=800&q=70"
+                 alt="昏暗走廊与门牌，对应爱坤影视网刑侦剧《第七档案室》条目配图" loading="lazy" width="800" height="500">
+            <span class="badge">剧集 · 刑侦</span>
+          </div>
+          <div class="card-body">
+            <h3>《第七档案室》</h3>
+            <p>旧案重查线，案件环环相扣，卷宗细节真实。中后段推理密度高，建议连续观看，否则容易漏掉伏笔。</p>
+            <div class="meta"><span>2026</span><span>犯罪 / 刑侦</span><span>全 24 集</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="465">👍 <span class="like-num">465</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="ranking-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">热播榜</span>
+        <h2 id="ranking-title">本周爱坤影视网热度与口碑双榜</h2>
+        <p>榜单综合播放完成度、收藏量与编辑评分生成，每周一更新，节假日加更一次。点击任意条目可回到片库查看详情与同类推荐。</p>
+      </div>
+      <div class="rank-list">
+        <a class="rank-item" href="#library">
+          <span class="rank-no">1</span>
+          <span class="rank-info"><strong>星尘纪元</strong><span>动漫 · 科幻冒险 · 评分 9.1</span></span>
+          <span class="rank-heat">热度 98.6</span>
+        </a>
+        <a class="rank-item" href="#library">
+          <span class="rank-no">2</span>
+          <span class="rank-info"><strong>第七档案室</strong><span>剧集 · 刑侦推理 · 评分 8.9</span></span>
+          <span class="rank-heat">热度 95.2</span>
+        </a>
+        <a class="rank-item" href="#library">
+          <span class="rank-no">3</span>
+          <span class="rank-info"><strong>夜行列车</strong><span>电影 · 悬疑剧情 · 评分 8.8</span></span>
+          <span class="rank-heat">热度 92.7</span>
+        </a>
+        <a class="rank-item" href="#library">
+          <span class="rank-no">4</span>
+          <span class="rank-info"><strong>长河灯火</strong><span>剧集 · 都市群像 · 评分 8.7</span></span>
+          <span class="rank-heat">热度 89.4</span>
+        </a>
+        <a class="rank-item" href="#library">
+          <span class="rank-no">5</span>
+          <span class="rank-info"><strong>深海回声</strong><span>纪录片 · 自然科普 · 评分 9.0</span></span>
+          <span class="rank-heat">热度 86.1</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">观影指南</span>
+        <h2 id="guide-title">怎么用爱坤影视网，把选片时间压缩到三分钟</h2>
+        <p>选片最耗的往往不是观看，而是挑选。爱坤影视网把编辑的判断标准写在明面上，你可以照着流程走一遍。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一、先用标签缩小范围</h3>
+          <p>片库顶部的类型标签是最快的入口。时间紧张时，直接点「电影」加「悬疑」，结果通常不超过两屏；如果想陪家人一起看，可以切到「喜剧 / 家庭」，再按年份排序，优先看近两年作品。爱坤影视网的标签系统刻意保持了粒度适中，避免出现几十个雷同分类让选择更难。</p>
+          <h3>二、看编辑点评而不是看简介</h3>
+          <p>每条目的简介只负责交代设定，真正帮你判断的是点评部分。爱坤影视网的编辑会明确写出「适合什么场景看」「前二十分钟是否慢热」「有没有需要提前了解的背景」，这些信息比一句笼统的好评更有参考价值。</p>
+          <div class="quote">一条可靠的推荐应该同时告诉你它好在哪、可能在哪些地方劝退你。爱坤影视网的每条点评都尽量保留这个「劝退提示」，让观众自己决定。</div>
+          <h3>三、把想看的先收藏起来</h3>
+          <p>片库卡片右下角的收藏按钮会即时切换状态，收藏过的条目下次再打开页面时仍会保留标记。周末打包看剧时，先收藏再逐个点开，比临时翻排行榜省事得多。</p>
+          <h3>四、留意地区与语种标注</h3>
+          <ul>
+            <li>国产剧集标注集数与更新节奏，便于判断是否需要追更。</li>
+            <li>海外作品标注配音与字幕版本说明，方便安排观看方式。</li>
+            <li>纪录片标注单集时长，适合碎片时间观看。</li>
+          </ul>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70"
+               alt="观众在屏幕前选片的场景，展示爱坤影视网观影指南配图" loading="lazy" width="800" height="533">
+          <figcaption>爱坤影视网建议：先定场景（独看／合看），再定类型，最后看点评，三分钟足够完成选片。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">影视资讯</span>
+        <h2 id="news-title">近期值得留意的影视动态</h2>
+        <p>爱坤影视网每日整理行业与片单相关的短讯，以下为近期几条编辑关注内容。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-card">
+          <time datetime="2026-12-22">2026-12-22</time>
+          <h3>《星尘纪元》确认追加三集</h3>
+          <p>制作方宣布第一季追加三集特别篇，继续围绕母舰线索展开，爱坤影视网已同步更新条目信息与集数。</p>
+        </article>
+        <article class="tl-card">
+          <time datetime="2026-12-19">2026-12-19</time>
+          <h3>冬日悬疑片单上线</h3>
+          <p>片库新增「冬日悬疑」合集，收录雪原、列车、小镇一类密闭空间题材，共 21 部，支持按年份筛选。</p>
+        </article>
+        <article class="tl-card">
+          <time datetime="2026-12-15">2026-12-15</time>
+          <h3>纪录片频道完成分类重构</h3>
+          <p>自然、历史、人物三类标签重新拆分，检索命中率提升明显，编辑点评也统一补充了观看建议。</p>
+        </article>
+        <article class="tl-card">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>年度口碑榜进入票选阶段</h3>
+          <p>爱坤影视网年度榜单开启票选，网友可在片库中为喜欢的条目点赞，投票结果将于月底公布。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于爱坤影视网的几个常见疑问</h2>
+        <p>点击任意问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱坤影视网的片库多久更新一次？</button>
+          <div class="faq-a"><p>片库条目每日上午八点前后完成一轮同步，评分与榜单数据每周一更新。遇到首播或完结当天，编辑会加更一次，主要补充集数、时长与点评。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部作品有时会出现两个条目？</button>
+          <div class="faq-a"><p>通常是导演剪辑版与公映版分别建档所致。爱坤影视网会在条目名称后标注版本，并在点评中说明差异时长与情节段落，避免选错版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存吗？</button>
+          <div class="faq-a"><p>点赞数与收藏状态在当前浏览器中即时生效并保留，便于你在同一设备上继续筛选。换设备后需要重新标记，这一点在页面提示中也有说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索找不到想看的片子怎么办？</button>
+          <div class="faq-a"><p>搜索支持片名、导演与题材关键词的模糊匹配。若仍无结果，建议改用类型标签逐级筛选，或把片名中的副标题去掉后重试，多数情况能提高命中率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">编辑点评会给出完整剧透吗？</button>
+          <div class="faq-a"><p>不会。点评集中在前半小时节奏、题材定位与观看建议，涉及关键转折时会用「中后段有多重反转」这类描述替代具体情节，尽量保持观看体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff;margin-bottom:.8rem;">
+          <span class="logo-mark" aria-hidden="true">爱</span>
+          <span>爱坤影视<span class="accent">网</span></span>
+        </a>
+        <p>爱坤影视网，专注高清电影、剧集、动漫与纪录片的资源索引与观影指南，用编辑的判断替你省下挑片时间。</p>
+      </div>
+      <div>
+        <h3>片库导航</h3>
+        <a href="#library">电影片库</a>
+        <a href="#library">剧集频道</a>
+        <a href="#library">动漫专区</a>
+        <a href="#library">纪录片</a>
+      </div>
+      <div>
+        <h3>内容推荐</h3>
+        <a href="#ranking">本周热播榜</a>
+        <a href="#guide">观影指南</a>
+        <a href="#news">影视资讯</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>关于站点</h3>
+        <a href="#top">网站介绍</a>
+        <a href="#faq">内容说明</a>
+        <a href="#faq">更新日志</a>
+        <a href="#faq">联系反馈</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱坤影视网 · 高清影视资源站</span>
+      <span>数据每日更新 · 页面信息仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* ---------- filter + search ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterGroup .chip'));
+  var note = document.getElementById('resultNote');
+  var currentFilter = 'all';
+
+  function apply(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = grid.querySelector('.empty-tip');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-tip';
+        empty.textContent = '没有找到匹配的条目，试试换一个关键词或切换类型标签。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    note.textContent = '共展示 ' + shown + ' 条推荐条目' + (q ? '（关键词：' + input.value.trim() + '）' : '') + '，数据每日更新。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.dataset.filter;
+      apply();
+    });
+  });
+
+  var debounceTimer = null;
+  input.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(apply, 180);
+  });
+  searchBtn.addEventListener('click', function(){
+    apply();
+    if(input.value.trim()){
+      showToast('已按“' + input.value.trim() + '”筛选片库');
+    } else {
+      showToast('请输入关键词后再搜索');
+    }
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* ---------- like + fav ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.like-num');
+      var base = parseInt(likeBtn.dataset.likes, 10);
+      var liked = likeBtn.classList.toggle('is-liked');
+      num.textContent = liked ? base + 1 : base;
+      likeBtn.dataset.likes = base;
+      showToast(liked ? '已为这部作品点赞' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('is-fav');
+      favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入收藏夹，可在片库中继续查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- faq accordion ---------- */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    targets.forEach(function(t, i){
+      if(t && t.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx && !a.classList.contains('header-cta'));
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
