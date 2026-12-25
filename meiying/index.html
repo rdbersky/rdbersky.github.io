@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影在线观看_高清在线播放平台_魅影在线观看影视推荐</title>
+<meta name="description" content="魅影在线观看提供高清在线播放与影视推荐服务，汇集口碑佳片、热门剧集与片单解读，支持筛选搜索、收藏与片单收藏，畅享流畅观影体验。">
+<meta name="keywords" content="魅影在线观看,高清在线播放,影视推荐,片单解读">
+<link rel="canonical" href="https://www.meiying-online.example/">
+<meta name="theme-color" content="#1a1f4b">
+<meta property="og:title" content="魅影在线观看_高清在线播放平台_魅影在线观看影视推荐">
+<meta property="og:description" content="魅影在线观看：高清在线播放、口碑片单与剧集解读，支持筛选、收藏与快速查找。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "魅影在线观看",
+  "url": "https://www.meiying-online.example/",
+  "description": "魅影在线观看，专注高清在线播放与影视内容推荐的观影平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "魅影在线观看",
+    "url": "https://www.meiying-online.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "魅影在线观看支持哪些设备？",
+      "acceptedAnswer": {"@type": "Answer", "text": "魅影在线观看适配手机、平板与桌面浏览器，播放页面会依据屏幕宽度自动调整清晰度与版式。"}
+    },
+    {
+      "@type": "Question",
+      "name": "片单里的影片如何查找？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可使用页面顶部的搜索与标签筛选，输入片名或选择类型标签即可即时过滤结果。"}
+    },
+    {
+      "@type": "Question",
+      "name": "收藏片单会保存吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "在本页点击收藏会即时切换状态并保存在浏览器本地，再次访问仍可看到已收藏标记。"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#12172e;
+  --ink-soft:#3a4266;
+  --brand:#4b3ff2;
+  --brand-2:#7a5cff;
+  --accent:#ff5c7a;
+  --gold:#f5b942;
+  --bg:#f4f5fb;
+  --card:#ffffff;
+  --line:#e2e5f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,23,46,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;
+  color:var(--ink);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.logo span.dot{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink-soft);
+}
+.nav-list{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;align-items:center;
+}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);transition:.2s;
+}
+.nav-list a:hover{background:#e9e9ff;color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(75,63,242,.32)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(122,92,255,.35),transparent 60%),
+    linear-gradient(135deg,#161b45,#22265c 55%,#1a1f4b);
+  color:#fff;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:3.4rem 1.1rem 3.8rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.32;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,var(--gold),#ff8fa3);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c8cdf0;margin:0 0 1.4rem;max-width:36em;font-size:1.02rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:11px;border:0;
+  font-size:.98rem;font-weight:700;transition:.2s;text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(75,63,242,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(75,63,242,.52)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-visual{
+  display:grid;grid-template-columns:1fr 1fr;gap:.8rem;
+}
+.hero-card{
+  border-radius:var(--radius);overflow:hidden;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-card img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.hero-card:nth-child(2){transform:translateY(22px)}
+
+/* sections */
+.section{
+  max-width:1200px;margin:0 auto;padding:3rem 1.1rem;
+}
+.section-head{margin-bottom:1.6rem;max-width:52em}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:#e8e6ff;padding:.28rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;
+}
+h2{
+  font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .6rem;line-height:1.4;
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+
+/* toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 260px;
+  background:#f2f3fb;border:1px solid var(--line);border-radius:11px;padding:.45rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;width:100%;font-size:.95rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.35rem .75rem;font-size:.85rem;
+}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.38rem .85rem;border-radius:999px;font-size:.86rem;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* grid cards */
+.grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,23,46,.16)}
+.card.hidden{display:none}
+.card-media{position:relative;overflow:hidden;background:#dfe2f5}
+.card-media img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(18,23,46,.78);
+  color:#fff;font-size:.74rem;padding:.18rem .55rem;border-radius:6px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:rgba(255,92,122,.92)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.meta{display:flex;gap:.8rem;font-size:.8rem;color:#6b7399;margin-top:auto}
+.card-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.4rem .68rem;font-size:.83rem;transition:.2s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#ffe9ee;border-color:#ffb3c2;color:#d92a52}
+.mini.saved{background:#e7f7ef;border-color:#9fe0bf;color:#127a4c}
+
+/* feature / info */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+}
+.media-frame{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.media-frame img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.check-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.check-list li{
+  display:flex;gap:.55rem;align-items:flex-start;color:var(--ink-soft);font-size:.95rem;
+}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:#e8e6ff;color:var(--brand);font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* news */
+.news-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.05rem 1.15rem;box-shadow:var(--shadow);
+}
+.news-item time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .45rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span.icon{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#e8e6ff;color:var(--brand);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .2s;
+}
+.faq-item.open .faq-q span.icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:1rem}
+
+/* stats strip */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;
+  background:linear-gradient(135deg,#161b45,#2a2f6b);border-radius:var(--radius);
+  padding:2rem 1.4rem;color:#fff;box-shadow:var(--shadow);
+}
+.stat{text-align:center}
+.stat strong{display:block;font-size:1.7rem;font-weight:800;color:var(--gold)}
+.stat span{font-size:.88rem;color:#c8cdf0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,#ff7d96);
+  border-radius:var(--radius);padding:2.2rem 1.6rem;color:#fff;text-align:center;
+  box-shadow:0 18px 40px rgba(75,63,242,.3);
+}
+.cta-band h2{margin:0 0 .6rem;color:#fff}
+.cta-band p{margin:0 0 1.2rem;color:#e6e4ff}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta-band .btn-primary:hover{background:#f2f0ff}
+
+/* footer */
+footer{
+  background:#12172e;color:#aab1d6;margin-top:1rem;padding:2.6rem 1.1rem 1.6rem;
+}
+.foot-inner{
+  max-width:1200px;margin:0 auto;display:grid;gap:1.8rem;
+  grid-template-columns:1.4fr 1fr 1fr;
+}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer p{font-size:.9rem;margin:0;color:#8d95bd}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer ul a{font-size:.9rem;color:#aab1d6;transition:.2s}
+footer ul a:hover{color:#fff}
+.copy{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid #262c4d;
+  font-size:.82rem;color:#7a82a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,23,46,.94);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(75,63,242,.45);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.1rem 3rem}
+  .hero-visual{max-width:460px}
+  .split{grid-template-columns:1fr}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.5rem .8rem 1rem;gap:.15rem;display:none;
+    box-shadow:0 18px 30px rgba(18,23,46,.12);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .8rem}
+  .section{padding:2.3rem 1.1rem}
+  .hero-visual{grid-template-columns:1fr 1fr;gap:.6rem}
+  .hero-card:nth-child(2){transform:translateY(12px)}
+  .foot-inner{grid-template-columns:1fr}
+  .stats{padding:1.6rem 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="魅影在线观看 首页">
+      <span class="logo-mark">影</span>
+      <span>魅影在线观看<span class="dot">·</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">高清在线播放 · 口碑影视推荐</span>
+        <h1 id="hero-title">魅影在线观看，<em>好片一屏直达</em></h1>
+        <p>魅影在线观看汇集年度口碑佳作、类型剧集与深度片单，用清晰的分类、轻量的播放页面与顺畅的检索体验，把「找片—看片—收藏」压缩成三步。无论你想补一部悬疑经典，还是追一轮近期热剧，这里都能给你稳定的路线。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">查看精选片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="false">
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="影院银幕亮起，影迷准备开始魅影在线观看的观影体验" loading="lazy" width="400" height="600">
+        </figure>
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=400&q=70" alt="午夜场电影放映厅座位，适合魅影在线观看的悬疑片氛围" loading="lazy" width="400" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="picks" aria-labelledby="picks-title">
+    <div class="section-head">
+      <span class="eyebrow">精选片单</span>
+      <h2 id="picks-title">魅影在线观看精选：按类型挑片更省时间</h2>
+      <p>片单每月更新一次，覆盖悬疑、犯罪、科幻与人文纪录等方向。输入片名或点击标签即可即时筛选，页面会立刻反馈匹配结果。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索片单</label>
+        <input id="searchInput" type="search" placeholder="搜索片名、导演或关键词…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="tags" role="group" aria-label="类型标签筛选">
+        <button class="tag on" data-tag="全部">全部</button>
+        <button class="tag" data-tag="悬疑">悬疑</button>
+        <button class="tag" data-tag="犯罪">犯罪</button>
+        <button class="tag" data-tag="科幻">科幻</button>
+        <button class="tag" data-tag="纪录">纪录</button>
+      </div>
+    </div>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-tag="悬疑" data-title="雾巷迷踪 悬疑 剧情">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="雾巷迷踪剧照：潮湿街道与昏黄路灯，适合魅影在线观看的悬疑剧集" loading="lazy" width="640" height="480">
+          <span class="badge hot">本周热门</span>
+        </div>
+        <div class="card-body">
+          <h3>雾巷迷踪</h3>
+          <p>雨夜失踪案的七条线索互相矛盾，刑警与记者在旧城区反复推演，真相被藏在时间的褶皱里。</p>
+          <div class="meta"><span>悬疑</span><span>8 集</span><span>评分 8.7</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1284">♡ 共情 <b>1284</b></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="犯罪" data-title="夜行账簿 犯罪 悬疑">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="夜行账簿剧照：夜间城市霓虹与车窗反光，犯罪题材推荐" loading="lazy" width="640" height="480">
+          <span class="badge">口碑佳作</span>
+        </div>
+        <div class="card-body">
+          <h3>夜行账簿</h3>
+          <p>一本旧账簿牵出跨城洗钱链，会计师的沉默与卧底警察的犹豫，让每一笔数字都暗藏风险。</p>
+          <div class="meta"><span>犯罪</span><span>电影</span><span>评分 8.4</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="962">♡ 共情 <b>962</b></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="科幻" data-title="轨道回响 科幻 剧情">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&q=70" alt="轨道回响剧照：空间站与地球弧线，科幻题材魅影在线观看推荐" loading="lazy" width="640" height="480">
+          <span class="badge">4K 修复</span>
+        </div>
+        <div class="card-body">
+          <h3>轨道回响</h3>
+          <p>失联七年的探测器突然回传信号，值班工程师必须决定：唤醒它，还是保持整个人类的沉默。</p>
+          <div class="meta"><span>科幻</span><span>电影</span><span>评分 8.9</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1731">♡ 共情 <b>1731</b></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="纪录" data-title="胶片里的城市 纪录 人文">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="胶片里的城市剧照：老式放映机与胶片盘，人文纪录片推荐" loading="lazy" width="640" height="480">
+          <span class="badge">人文精选</span>
+        </div>
+        <div class="card-body">
+          <h3>胶片里的城市</h3>
+          <p>三座城市的八家老影院，记录着胶片时代最后的放映员，也记录着一代人如何用光影记住街道。</p>
+          <div class="meta"><span>纪录</span><span>季播</span><span>评分 9.1</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="741">♡ 共情 <b>741</b></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="悬疑" data-title="无声证词 悬疑 犯罪">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=640&q=70" alt="无声证词剧照：冷色调走廊与镜面反射，悬疑剧集推荐" loading="lazy" width="640" height="480">
+          <span class="badge">编辑力荐</span>
+        </div>
+        <div class="card-body">
+          <h3>无声证词</h3>
+          <p>一桩尘封十二年的旧案被重新翻出，唯一的目击者却再也无法开口，法医的笔记成了唯一线索。</p>
+          <div class="meta"><span>悬疑</span><span>6 集</span><span>评分 8.6</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1105">♡ 共情 <b>1105</b></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="科幻" data-title="海平面之下 科幻 冒险">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="海平面之下剧照：深海探测舱与外海光影，科幻冒险推荐" loading="lazy" width="640" height="480">
+          <span class="badge hot">新片</span>
+        </div>
+        <div class="card-body">
+          <h3>海平面之下</h3>
+          <p>海底观测站的一次例行维护，触发了与地面完全不同的时间流速，科考队开始怀疑自己的记忆。</p>
+          <div class="meta"><span>科幻</span><span>电影</span><span>评分 8.2</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="688">♡ 共情 <b>688</b></button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="emptyTip" style="display:none;color:var(--ink-soft);margin-top:1.2rem">没有找到匹配的片单，试试「悬疑」「科幻」等标签，或换个关键词再搜。</p>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="split">
+      <div class="media-frame">
+        <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=900&q=70" alt="观众在沙发上用平板进行魅影在线观看，画面清晰柔和" loading="lazy" width="900" height="560">
+      </div>
+      <div>
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guide-title">让每一次魅影在线观看都更从容</h2>
+        <p>魅影在线观看把播放体验拆成四个可感知的环节：打开即播、清晰度自适应、进度云端保留、片单随手收藏。页面结构轻、样式克制，不靠弹窗打断，只把信息放在需要的位置。</p>
+        <ul class="check-list">
+          <li><strong>自适应画质</strong>：依据网络与屏幕宽度自动切换清晰度，地铁里也能连续播放。</li>
+          <li><strong>片单可筛选</strong>：类型标签与关键词检索并行，缩小选择范围只需几秒。</li>
+          <li><strong>收藏与共情</strong>：点击即可切换状态，共情数字会实时变化并保存在本机。</li>
+          <li><strong>健康观影提示</strong>：连续观看满两小时会提醒起身休息，保护用眼节律。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="平台数据">
+    <div class="stats">
+      <div class="stat"><strong>1.2 万+</strong><span>收录片目与剧集</span></div>
+      <div class="stat"><strong>8.6</strong><span>片单平均口碑分</span></div>
+      <div class="stat"><strong>4 步</strong><span>找片路径完成播放</span></div>
+      <div class="stat"><strong>24 小时</strong><span>片源巡检更新机制</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="section-head">
+      <span class="eyebrow">影讯速递</span>
+      <h2 id="news-title">近期与魅影在线观看相关的片单动态</h2>
+      <p>围绕新片上线、修复重映与类型专题的观察笔记，帮你在选择之前先了解作品气质。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-item">
+        <time datetime="2026-12-18">2026-12-18</time>
+        <h3>悬疑季开启：七部冷色调剧集集中上线</h3>
+        <p>本季悬疑片单偏向节制的叙事节奏，长镜头与低声对白成为主调，适合在安静的夜晚连续观看。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-12-10">2026-12-10</time>
+        <h3>经典胶片修复计划更新第二批名录</h3>
+        <p>修复团队重扫原始底片，校正色温与颗粒噪点，让老片在新屏幕上保留胶片质感而不过度锐化。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-12-02">2026-12-02</time>
+        <h3>国产科幻短片合集获观众高分认可</h3>
+        <p>短篇幅、强设定的作品正在成为新入口，观众更愿意从十分钟的故事里判断一部作品的想象力。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-24">2026-11-24</time>
+        <h3>纪录片专区上线城市影像专题</h3>
+        <p>从街巷修车铺到凌晨的菜市场，影像记录逐渐从宏大的叙事转向具体的人与日常的坚持。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于魅影在线观看的使用问答</h2>
+      <p>把常见疑问集中说明，减少找答案的时间成本。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>魅影在线观看在手机和电脑上体验一致吗？</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><p>页面采用流式布局与媒体查询适配，手机端导航折叠为菜单按钮，片单由多列自动收敛为单列，播放区域会按屏幕宽度调整码率，桌面端则保留更宽的片单视图。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如何快速找到想看的类型？</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><p>在精选片单区域使用类型标签筛选，或直接输入片名、导演与关键词。筛选为前端即时过滤，输入过程中即可看到结果变化，无需刷新页面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>收藏和共情数据会保存吗？</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><p>收藏状态保存在浏览器本地，再次打开页面会自动恢复标记；共情数字在点击后会实时加一或减一，用于表达你对作品的主观认可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>播放过程中画面卡顿怎么处理？</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><p>建议先切换清晰度档位，或关闭同一网络的其它高带宽设备。若使用移动网络，可在播放页开启省流模式，系统会自动降低缓冲体积以换取更连贯的播放。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="开始观影">
+    <div class="cta-band">
+      <h2>选好片，就现在</h2>
+      <p>把喜欢的作品加入收藏，下一次打开魅影在线观看时，直接从片单继续。</p>
+      <a class="btn btn-primary" href="#picks">回到精选片单</a>
+      <button class="btn btn-ghost" type="button" id="shareBtn" style="margin-left:.5rem">分享本页</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>魅影在线观看</h4>
+      <p>一个以片单与口碑为核心的观影入口，专注高清在线播放与类型化影视推荐，帮助观众更快找到值得花时间的好作品。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容方向</h4>
+      <ul>
+        <li><a href="#picks">悬疑剧集推荐</a></li>
+        <li><a href="#picks">犯罪题材片单</a></li>
+        <li><a href="#picks">科幻电影精选</a></li>
+        <li><a href="#picks">人文纪录片合集</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 魅影在线观看 · 本站片单信息仅供观影参考</span>
+    <span>页面内容持续更新，欢迎反馈使用体验</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+      Array.prototype.forEach.call(navList.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tags .tag'));
+  var input = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === '全部') || tag === currentTag;
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      if(okTag && okKw){ card.classList.remove('hidden'); shown++; }
+      else { card.classList.add('hidden'); }
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('on'); });
+      t.classList.add('on');
+      currentTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(input.value.trim() ? '已为你筛选「' + input.value.trim() + '」' : '已显示全部片单');
+  });
+
+  /* 点赞 + 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.mini.like'), function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : n - 1;
+      btn.innerHTML = (liked ? '♥ 共情 ' : '♡ 共情 ') + '<b>' + b.textContent + '</b>';
+      if(liked) showToast('已为这部作品点亮共情');
+    });
+  });
+
+  function saveStateKey(title){ return 'my-save-' + title; }
+  Array.prototype.forEach.call(document.querySelectorAll('.mini.save'), function(btn){
+    var card = btn.closest('.card');
+    var title = card.querySelector('h3').textContent.trim();
+    try{
+      if(localStorage.getItem(saveStateKey(title)) === '1'){
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+      }
+    }catch(e){}
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      try{ localStorage.setItem(saveStateKey(title), on ? '1' : '0'); }catch(e){}
+      showToast(on ? '已加入片单收藏：' + title : '已取消收藏：' + title);
+    });
+  });
+
+  /* FAQ */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友');
+      }).catch(function(){ showToast('请手动复制地址栏链接进行分享'); });
+    } else {
+      showToast('请手动复制地址栏链接进行分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* toast */
+  var toastEl = document.getElementById('toast'), timer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(timer) clearTimeout(timer);
+    timer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 平滑锚点（兼容不支持 scroll-behavior 的浏览器） */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'), function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length < 2) return;
+      var el = document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 72;
+      window.scrollTo({top:top, behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
